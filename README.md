@@ -5,14 +5,6 @@
   <img src="assets/banner-1280x640-dark.png#gh-dark-mode-only" alt="Brutalist Apps — a suite of minimal apps for desktop and mobile">
 </p>
 
-A suite of minimal apps for desktop and mobile.
-
-Brutalist Apps by lrpsec is a suite of minimal, slim apps for desktop and mobile. They are free and open source under the MIT license, with no ads, no tracking and no network use. Everything runs offline. The apps launch in English and Spanish, with more languages coming, and each one has a light and dark theme plus a full-screen settings screen.
-
-This repository is the public home for the suite: downloads, checksums, VirusTotal links, documentation and (when you decide to publish it) source. **Version 1.0 is not released yet.** Download links, hashes and scan results below are placeholders and will be filled in at release. App screenshots are also still placeholders.
-
-**Website:** [lrpsec.com/brutalist-apps](https://lrpsec.com/brutalist-apps/)
-
 ## Apps
 
 <table>
@@ -40,8 +32,6 @@ This repository is the public home for the suite: downloads, checksums, VirusTot
 
 ## Platforms
 
-Windows apps are written in .NET WPF. Android apps ship as APKs. Games is Windows only. Home and Keyboard are Android only. Cinema and Maps are planned and are not part of 1.0.
-
 | App | Windows | Android |
 | --- | --- | --- |
 | Books | Yes | Yes |
@@ -63,10 +53,6 @@ Windows apps are written in .NET WPF. Android apps ship as APKs. Games is Window
 
 ## Downloads
 
-Installers and packages will be attached to the [GitHub Release](https://github.com/lrpsec/brutalist-apps/releases) for 1.0 and also published on [itch.io](https://itch.io) (store URL TBD). Suggested file names are below; links will be added when the files exist. Binaries will not be committed to this repository — only release attachments.
-
-Google Play is not available yet.
-
 | App | Windows | Android |
 | --- | --- | --- |
 | Books | `Books-1.0-Setup.exe` (link TBD) | `Books-1.0.apk` (link TBD) |
@@ -86,13 +72,7 @@ Google Play is not available yet.
 | Cinema | Coming soon | Coming soon |
 | Maps | Coming soon | Coming soon |
 
-You can also download the suite from itch.io once that page is public (URL TBD).
-
 ## Checksums and VirusTotal
-
-Every published file will have a SHA-256 checksum in [SHA256SUMS](SHA256SUMS) and a [VirusTotal](https://www.virustotal.com/) scan. All values are **TBD** until the 1.0 files are built, hashed and uploaded. After release, a VirusTotal link will look like `https://www.virustotal.com/gui/file/<sha256>`.
-
-Please verify the SHA-256 of anything you download against [SHA256SUMS](SHA256SUMS) before you install it.
 
 | App | File | SHA-256 | VirusTotal |
 | --- | --- | --- | --- |
@@ -126,64 +106,15 @@ Please verify the SHA-256 of anything you download against [SHA256SUMS](SHA256SU
 
 ### Windows
 
-1. Download the installer (`App-1.0-Setup.exe`) from the GitHub Release or from itch.io.
-2. Check its SHA-256 against [SHA256SUMS](SHA256SUMS) and, once published, the VirusTotal link in the table above.
-3. Run the installer. Windows 10 or 11 and [Microsoft .NET Framework 4.8](https://dotnet.microsoft.com/download/dotnet-framework/net48) are required. If 4.8 is missing, install it from Microsoft first.
-4. **SmartScreen.** Until the installers are signed with a Windows code signing certificate (not decided yet), Windows may show “Windows protected your PC” and hide the run button behind **More info**. That is normal for a new, unsigned app. If the file name, publisher (or “Unknown publisher”), size and SHA-256 match what this repository lists, you can choose **Run anyway**. If anything does not match, do not run it.
-
 ### Android
-
-The apps are not on Google Play yet. You install them by sideloading the APK.
-
-1. Download the APK (`App-1.0.apk`) from the GitHub Release or from itch.io onto the device.
-2. Check its SHA-256 against [SHA256SUMS](SHA256SUMS) and, once published, the VirusTotal link above.
-3. Open the file in the Files app (or your browser’s download list). Android will ask you to allow that source to install apps, if you have not already.
-4. Confirm the install. For **Home**, set it as the default home screen in Android settings when you are ready. For **Keyboard**, enable it under system keyboard settings and switch to it; Android will also show its own input-method warning, which is expected.
-
-Uninstalling uses the usual Android or Windows settings. Home can be replaced by another launcher at any time.
 
 ## System requirements
 
-| Platform | Requirement |
-| --- | --- |
-| Windows | Windows 10 or Windows 11, with .NET Framework 4.8 |
-| Android | Minimum version **TBD** (to be confirmed before 1.0) |
-| Network | None. The apps are meant to run offline |
-
 ## Android permissions
-
-These are **provisional**. They were taken from the current Android apps and must be reviewed before 1.0, because several apps are still being changed (including Calendar and Clock). The table is here so the release listing is ready to fill in.
-
-| App | Permissions (provisional) |
-| --- | --- |
-| Books | None declared in the current app. Confirm at 1.0 (folder access may use the system picker). |
-| Calculator | None declared in the current app. Confirm at 1.0. |
-| Calendar | Exact alarms, notifications, full-screen intent, vibrate, start at boot, wake lock, and a foreground service. Confirm at 1.0 — this app is being rebuilt. |
-| Camera | Camera, microphone, and storage (to save photos and video). Confirm at 1.0. |
-| Clock | Exact alarms, notifications, full-screen intent, vibrate, start at boot, wake lock, and a foreground service (from the current Alarms app, which is being moved into Clock). Confirm at 1.0. |
-| Files | Storage, all-files access, and request to install packages. These are broad permissions — confirm whether each is still needed at 1.0. |
-| Gallery | Read images, video, and selected visual media (and legacy storage). Confirm at 1.0. |
-| Games | Windows only. No Android app. |
-| Home | Request to delete packages (for uninstall from the launcher). Confirm at 1.0. |
-| Keyboard | No runtime permissions declared. It is a system keyboard (input method). Nothing you type is stored. Confirm at 1.0. |
-| Music | Notifications, a media playback foreground service, wake lock, and access to audio files. Confirm at 1.0. |
-| Notes | None declared in the current app. Confirm at 1.0 (the notes folder may use the system picker). |
-| Paint | Legacy write storage in the current app. Confirm at 1.0, especially on newer Android versions. |
-| Recorder | Microphone, a microphone foreground service, notifications, wake lock, and storage. Confirm at 1.0. |
-| Cinema | Coming soon. Not in the 1.0 release. |
-| Maps | Coming soon. Features and permissions are not decided yet. |
-
-Windows apps do not use an Android-style permission list. They use the usual Windows access to files and devices you open in the app (for example the microphone in Recorder, or the camera in Camera).
 
 ## Privacy
 
-No ads, no tracking, and no network use. Everything runs offline.
-
-A short policy for this repository is in [PRIVACY.md](PRIVACY.md). The official policy on the website is [lrpsec.com/brutalist-apps/privacy](https://lrpsec.com/brutalist-apps/privacy/).
-
 ## Screenshots
-
-App screenshots will be added when the 1.0 apps are ready. Until then, these are labeled placeholders (16:9 desktop and 9:16 phone). Swap the files in [`assets/screenshots/`](assets/screenshots/) for the real shots and keep the same file names, or update the names here.
 
 <p align="center">
   <img src="assets/screenshots/books-desktop-16x9.png" width="30%" alt="Books — screenshot coming soon">
@@ -218,25 +149,9 @@ Answer (to be filled)
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md). The first public release will be **1.0**, date TBD.
-
 ## Roadmap
 
-Planned after 1.0 (dates TBD):
-
-- **Cinema** — a local TV and movie library and player, with MKV and metadata
-- **Maps** — a maps app for the suite (features not decided yet)
-- **More languages** — beyond English and Spanish
-- Website descriptions, FAQ and real app screenshots, once the apps are finished
-- Google Play, later (not part of the first launch)
-
 ## Source
-
-This project does not accept outside contributions (pull requests), but bug reports and suggestions through issues are welcome.
-
-Whether the application source will live in this repository is not decided yet. This first commit is documentation, artwork and placeholders only. It does not include app source, installers, APKs or releases.
-
-Build instructions will be added if and when the source is published.
 
 ## License
 
@@ -244,10 +159,4 @@ Build instructions will be added if and when the source is published.
 
 ## Security
 
-Please report vulnerabilities privately to [business@lrpsec.com](mailto:business@lrpsec.com). See [SECURITY.md](SECURITY.md).
-
 ## Support and contact
-
-- Website: [lrpsec.com/brutalist-apps](https://lrpsec.com/brutalist-apps/)
-- Email: [business@lrpsec.com](mailto:business@lrpsec.com)
-- Issues: [bug report](https://github.com/lrpsec/brutalist-apps/issues/new?template=bug_report.md) or [feature request](https://github.com/lrpsec/brutalist-apps/issues/new?template=feature_request.md)
