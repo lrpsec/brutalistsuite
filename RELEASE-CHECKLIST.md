@@ -8,7 +8,7 @@ Date / version: _______________
 
 - [ ] Windows installers built for every Windows app in this release (`.exe`), named as in the README (for example `Books-1.0-Setup.exe`)
 - [ ] Android APKs built for every Android app in this release, named as in the README (for example `Books-1.0.apk`)
-- [ ] Games is Windows only; Home and Keyboard are Android only; Cinema and Maps are not in 1.0
+- [ ] Games, Home and Keyboard are paused and not included; Cinema and Maps are not in 1.0
 - [ ] Version number and “about” information inside each app match the release (1.0)
 - [ ] English and Spanish strings checked
 - [ ] Light and dark themes open correctly
@@ -61,7 +61,7 @@ A file page on VirusTotal has the form:
 
 ## Website
 
-- [ ] Download buttons on [baresuite.lrpsec.com](https://baresuite.lrpsec.com/) pointed at the GitHub Release
+- [ ] Download buttons on [brutalistsuite.lrpsec.com](https://brutalistsuite.lrpsec.com/) pointed at the GitHub Release
 - [ ] Site descriptions, FAQ and screenshots updated if that copy is ready
 - [ ] Privacy policy still matches how the released apps actually behave
 
@@ -69,4 +69,4 @@ A file page on VirusTotal has the form:
 
 - [ ] A clean machine (or a VM) can install a Windows app and an Android APK from the public links
 - [ ] SHA-256 of the downloaded files still matches `SHA256SUMS`
-- [ ] Support email [baresuite@lrpsec.com](mailto:baresuite@lrpsec.com) is monitored
+- [ ] Support email [brutalistsuite@lrpsec.com](mailto:brutalistsuite@lrpsec.com) is monitored

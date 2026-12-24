@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="assets/banner-1280x640-light.png#gh-light-mode-only" width="100%" alt="BARESUITE — a suite of minimal apps for desktop and mobile">
-  <img src="assets/banner-1280x640-dark.png#gh-dark-mode-only" width="100%" alt="BARESUITE — a suite of minimal apps for desktop and mobile">
+  <img src="assets/banner-1280x640-light.png#gh-light-mode-only" width="100%" alt="BRUTALIST SUITE — a suite of minimal apps for desktop and mobile">
+  <img src="assets/banner-1280x640-dark.png#gh-dark-mode-only" width="100%" alt="BRUTALIST SUITE — a suite of minimal apps for desktop and mobile">
 </p>
 
-<h1 align="center">BARESUITE</h1>
+<h1 align="center">BRUTALIST SUITE</h1>
 
 <p align="center"><strong>A suite of minimal apps for desktop and mobile.</strong></p>
 
 <p align="center">
-  <a href="https://baresuite.lrpsec.com/">Website</a> ·
-  <a href="https://github.com/lrpsec/baresuite/releases">Releases</a> ·
+  <a href="https://brutalistsuite.lrpsec.com/">Website</a> ·
+  <a href="https://github.com/lrpsec/brutalistsuite/releases">Releases</a> ·
   <a href="#apps">Apps</a> ·
-  <a href="https://baresuite.lrpsec.com/privacy-policy/">Privacy Policy</a> ·
+  <a href="https://brutalistsuite.lrpsec.com/privacy-policy/">Privacy Policy</a> ·
   <a href="SECURITY.md">Security</a> ·
   <a href="LICENSE">License</a>
 </p>
@@ -24,7 +24,7 @@
 - **Zero ads, trackers or telemetry.** Nothing is collected and nothing is sent anywhere.
 - **Local-first and offline.** Your files stay on your device, and the apps work without an internet connection.
 - **Windows and Android.** Windows 10/11 and Android 8.0 or newer.
-- **7 languages.** English, Spanish, Portuguese (Brazil), Portuguese (Portugal), French, German and Italian on the [BARESUITE website](https://baresuite.lrpsec.com/).
+- **7 languages.** English, Spanish, Portuguese (Brazil), Portuguese (Portugal), French, German and Italian on the [BRUTALIST SUITE website](https://brutalistsuite.lrpsec.com/).
 - **One look.** Chakra Petch type, thick square borders, and a light or dark theme.
 
 ---
@@ -33,300 +33,237 @@
 
 | # | App | Platforms |
 | --- | --- | --- |
-| 01 | [BARESUITE Books](#baresuite-books) | Windows · Android |
-| 02 | [BARESUITE Calculator](#baresuite-calculator) | Windows · Android |
-| 03 | [BARESUITE Calendar](#baresuite-calendar) | Windows · Android |
-| 04 | [BARESUITE Camera](#baresuite-camera) | Windows · Android |
-| 05 | [BARESUITE Clock](#baresuite-clock) | Windows · Android |
-| 06 | [BARESUITE Files](#baresuite-files) | Windows · Android |
-| 07 | [BARESUITE Gallery](#baresuite-gallery) | Windows · Android |
-| 08 | [BARESUITE Games](#baresuite-games) | Windows |
-| 09 | [BARESUITE Home](#baresuite-home) | Android |
-| 10 | [BARESUITE Keyboard](#baresuite-keyboard) | Android |
-| 11 | [BARESUITE Music](#baresuite-music) | Windows · Android |
-| 12 | [BARESUITE Notes](#baresuite-notes) | Windows · Android |
-| 13 | [BARESUITE Paint](#baresuite-paint) | Windows · Android |
-| 14 | [BARESUITE Recorder](#baresuite-recorder) | Windows · Android |
+| 01 | [BRUTALIST SUITE Books](#brutalist-suite-books) | Windows · Android |
+| 02 | [BRUTALIST SUITE Calculator](#brutalist-suite-calculator) | Windows · Android |
+| 03 | [BRUTALIST SUITE Calendar](#brutalist-suite-calendar) | Windows · Android |
+| 04 | [BRUTALIST SUITE Camera](#brutalist-suite-camera) | Windows · Android |
+| 05 | [BRUTALIST SUITE Clock](#brutalist-suite-clock) | Windows · Android |
+| 06 | [BRUTALIST SUITE Files](#brutalist-suite-files) | Windows · Android |
+| 07 | [BRUTALIST SUITE Gallery](#brutalist-suite-gallery) | Windows · Android |
+| 08 | [BRUTALIST SUITE Music](#brutalist-suite-music) | Windows · Android |
+| 09 | [BRUTALIST SUITE Notes](#brutalist-suite-notes) | Windows · Android |
+| 10 | [BRUTALIST SUITE Paint](#brutalist-suite-paint) | Windows · Android |
+| 11 | [BRUTALIST SUITE Recorder](#brutalist-suite-recorder) | Windows · Android |
 
-<sub>BARESUITE Cinema and BARESUITE Maps are coming soon.</sub>
+<sub>BRUTALIST SUITE Cinema and BRUTALIST SUITE Maps are coming soon.</sub>
 
 ---
 
-### BARESUITE Books
+### BRUTALIST SUITE Books
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BARESUITE Books. -->
+<!-- Add a short description of BRUTALIST SUITE Books. -->
 
 **Features**
 
-<!-- List the key features of BARESUITE Books. -->
+<!-- List the key features of BRUTALIST SUITE Books. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BARESUITE Books. -->
+<!-- Add screenshots of BRUTALIST SUITE Books. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BARESUITE Calculator
+### BRUTALIST SUITE Calculator
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BARESUITE Calculator. -->
+<!-- Add a short description of BRUTALIST SUITE Calculator. -->
 
 **Features**
 
-<!-- List the key features of BARESUITE Calculator. -->
+<!-- List the key features of BRUTALIST SUITE Calculator. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BARESUITE Calculator. -->
+<!-- Add screenshots of BRUTALIST SUITE Calculator. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BARESUITE Calendar
+### BRUTALIST SUITE Calendar
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BARESUITE Calendar. -->
+<!-- Add a short description of BRUTALIST SUITE Calendar. -->
 
 **Features**
 
-<!-- List the key features of BARESUITE Calendar. -->
+<!-- List the key features of BRUTALIST SUITE Calendar. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BARESUITE Calendar. -->
+<!-- Add screenshots of BRUTALIST SUITE Calendar. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BARESUITE Camera
+### BRUTALIST SUITE Camera
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BARESUITE Camera. -->
+<!-- Add a short description of BRUTALIST SUITE Camera. -->
 
 **Features**
 
-<!-- List the key features of BARESUITE Camera. -->
+<!-- List the key features of BRUTALIST SUITE Camera. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BARESUITE Camera. -->
+<!-- Add screenshots of BRUTALIST SUITE Camera. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BARESUITE Clock
+### BRUTALIST SUITE Clock
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BARESUITE Clock. -->
+<!-- Add a short description of BRUTALIST SUITE Clock. -->
 
 **Features**
 
-<!-- List the key features of BARESUITE Clock. -->
+<!-- List the key features of BRUTALIST SUITE Clock. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BARESUITE Clock. -->
+<!-- Add screenshots of BRUTALIST SUITE Clock. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BARESUITE Files
+### BRUTALIST SUITE Files
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BARESUITE Files. -->
+<!-- Add a short description of BRUTALIST SUITE Files. -->
 
 **Features**
 
-<!-- List the key features of BARESUITE Files. -->
+<!-- List the key features of BRUTALIST SUITE Files. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BARESUITE Files. -->
+<!-- Add screenshots of BRUTALIST SUITE Files. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BARESUITE Gallery
+### BRUTALIST SUITE Gallery
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BARESUITE Gallery. -->
+<!-- Add a short description of BRUTALIST SUITE Gallery. -->
 
 **Features**
 
-<!-- List the key features of BARESUITE Gallery. -->
+<!-- List the key features of BRUTALIST SUITE Gallery. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BARESUITE Gallery. -->
+<!-- Add screenshots of BRUTALIST SUITE Gallery. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BARESUITE Games
-
-<sub>Windows</sub>
-
-**Description**
-
-<!-- Add a short description of BARESUITE Games. -->
-
-**Features**
-
-<!-- List the key features of BARESUITE Games. -->
-
-**Screenshots**
-
-<!-- Add screenshots of BARESUITE Games. -->
-
-<p align="right"><a href="#apps">Back to apps ↑</a></p>
-
----
-
-### BARESUITE Home
-
-<sub>Android</sub>
-
-**Description**
-
-<!-- Add a short description of BARESUITE Home. -->
-
-**Features**
-
-<!-- List the key features of BARESUITE Home. -->
-
-**Screenshots**
-
-<!-- Add screenshots of BARESUITE Home. -->
-
-<p align="right"><a href="#apps">Back to apps ↑</a></p>
-
----
-
-### BARESUITE Keyboard
-
-<sub>Android</sub>
-
-**Description**
-
-<!-- Add a short description of BARESUITE Keyboard. -->
-
-**Features**
-
-<!-- List the key features of BARESUITE Keyboard. -->
-
-**Screenshots**
-
-<!-- Add screenshots of BARESUITE Keyboard. -->
-
-<p align="right"><a href="#apps">Back to apps ↑</a></p>
-
----
-
-### BARESUITE Music
+### BRUTALIST SUITE Music
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BARESUITE Music. -->
+<!-- Add a short description of BRUTALIST SUITE Music. -->
 
 **Features**
 
-<!-- List the key features of BARESUITE Music. -->
+<!-- List the key features of BRUTALIST SUITE Music. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BARESUITE Music. -->
+<!-- Add screenshots of BRUTALIST SUITE Music. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BARESUITE Notes
+### BRUTALIST SUITE Notes
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BARESUITE Notes. -->
+<!-- Add a short description of BRUTALIST SUITE Notes. -->
 
 **Features**
 
-<!-- List the key features of BARESUITE Notes. -->
+<!-- List the key features of BRUTALIST SUITE Notes. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BARESUITE Notes. -->
+<!-- Add screenshots of BRUTALIST SUITE Notes. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BARESUITE Paint
+### BRUTALIST SUITE Paint
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BARESUITE Paint. -->
+<!-- Add a short description of BRUTALIST SUITE Paint. -->
 
 **Features**
 
-<!-- List the key features of BARESUITE Paint. -->
+<!-- List the key features of BRUTALIST SUITE Paint. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BARESUITE Paint. -->
+<!-- Add screenshots of BRUTALIST SUITE Paint. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BARESUITE Recorder
+### BRUTALIST SUITE Recorder
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BARESUITE Recorder. -->
+<!-- Add a short description of BRUTALIST SUITE Recorder. -->
 
 **Features**
 
-<!-- List the key features of BARESUITE Recorder. -->
+<!-- List the key features of BRUTALIST SUITE Recorder. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BARESUITE Recorder. -->
+<!-- Add screenshots of BRUTALIST SUITE Recorder. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
@@ -334,24 +271,21 @@
 
 ## Downloads
 
-Downloads for Windows (`.exe`) and Android (`.apk`) are published on the [Releases](https://github.com/lrpsec/baresuite/releases) page. See the [website](https://baresuite.lrpsec.com/) for more.
+Downloads for Windows (`.exe`) and Android (`.apk`) are published on the [Releases](https://github.com/lrpsec/brutalistsuite/releases) page. See the [website](https://brutalistsuite.lrpsec.com/) for more.
 
 | App | Windows | Android |
 | --- | --- | --- |
-| BARESUITE Books | `.exe` | `.apk` |
-| BARESUITE Calculator | `.exe` | `.apk` |
-| BARESUITE Calendar | `.exe` | `.apk` |
-| BARESUITE Camera | `.exe` | `.apk` |
-| BARESUITE Clock | `.exe` | `.apk` |
-| BARESUITE Files | `.exe` | `.apk` |
-| BARESUITE Gallery | `.exe` | `.apk` |
-| BARESUITE Games | `.exe` | — |
-| BARESUITE Home | — | `.apk` |
-| BARESUITE Keyboard | — | `.apk` |
-| BARESUITE Music | `.exe` | `.apk` |
-| BARESUITE Notes | `.exe` | `.apk` |
-| BARESUITE Paint | `.exe` | `.apk` |
-| BARESUITE Recorder | `.exe` | `.apk` |
+| BRUTALIST SUITE Books | `.exe` | `.apk` |
+| BRUTALIST SUITE Calculator | `.exe` | `.apk` |
+| BRUTALIST SUITE Calendar | `.exe` | `.apk` |
+| BRUTALIST SUITE Camera | `.exe` | `.apk` |
+| BRUTALIST SUITE Clock | `.exe` | `.apk` |
+| BRUTALIST SUITE Files | `.exe` | `.apk` |
+| BRUTALIST SUITE Gallery | `.exe` | `.apk` |
+| BRUTALIST SUITE Music | `.exe` | `.apk` |
+| BRUTALIST SUITE Notes | `.exe` | `.apk` |
+| BRUTALIST SUITE Paint | `.exe` | `.apk` |
+| BRUTALIST SUITE Recorder | `.exe` | `.apk` |
 
 ---
 
@@ -375,7 +309,7 @@ The hash should match the one listed in `SHA256SUMS`. You can also scan a file o
 
 ## Privacy and security
 
-BARESUITE apps have no ads, no tracking and no network use. Read the summary in [PRIVACY.md](PRIVACY.md) and the full [Privacy Policy](https://baresuite.lrpsec.com/privacy-policy/).
+BRUTALIST SUITE apps have no ads, no tracking and no network use. Read the summary in [PRIVACY.md](PRIVACY.md) and the full [Privacy Policy](https://brutalistsuite.lrpsec.com/privacy-policy/).
 
 To report a security issue privately, follow [SECURITY.md](SECURITY.md).
 
@@ -386,5 +320,5 @@ To report a security issue privately, follow [SECURITY.md](SECURITY.md).
 [MIT](LICENSE) © lrpsec
 
 <p align="center">
-  <sub><a href="https://baresuite.lrpsec.com/">baresuite.lrpsec.com</a> · <a href="mailto:baresuite@lrpsec.com">baresuite@lrpsec.com</a> · <a href="https://lrpsec.com/">lrpsec.com</a></sub>
+  <sub><a href="https://brutalistsuite.lrpsec.com/">brutalistsuite.lrpsec.com</a> · <a href="mailto:brutalistsuite@lrpsec.com">brutalistsuite@lrpsec.com</a> · <a href="https://lrpsec.com/">lrpsec.com</a></sub>
 </p>

@@ -1,6 +1,6 @@
 # Changelog
 
-All notable releases of BARESUITE by lrpsec will be listed here.
+All notable releases of BRUTALIST SUITE by lrpsec will be listed here.
 
 ## 1.0 — date TBD
 
@@ -8,13 +8,15 @@ First public release of the suite. Every app below is a new 1.0.
 
 ### Included
 
-- Books, Calculator, Calendar, Camera, Clock, Files, Gallery, Games, Home, Keyboard, Music, Notes, Paint, Recorder
+- Books, Calculator, Calendar, Camera, Clock, Files, Gallery, Music, Notes, Paint, Recorder
 - Windows 10/11 (.NET WPF, .NET Framework 4.8) and Android (minimum version TBD)
 - English and Spanish
 - Light and dark themes
 - MIT license, no ads, no tracking, offline use
 
 ### Not in this release
+
+- Games, Home and Keyboard (paused)
 
 - Cinema (coming soon)
 - Maps (coming soon; features not decided yet)

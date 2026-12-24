@@ -2,7 +2,7 @@
 
 Please report security issues privately. Do not open a public GitHub issue for a vulnerability.
 
-**Email:** [baresuite@lrpsec.com](mailto:baresuite@lrpsec.com)
+**Email:** [brutalistsuite@lrpsec.com](mailto:brutalistsuite@lrpsec.com)
 
 Include enough detail to reproduce the problem (which app and platform, version, and the steps). Attachments such as a short recording or a sample file help, as long as they do not include other people's private data.
 
