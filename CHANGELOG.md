@@ -1,6 +1,6 @@
 # Changelog
 
-All notable releases of BRUTALIST SUITE by lrpsec will be listed here.
+All notable releases of Brutalist Suite by lrpsec will be listed here.
 
 ## 1.0 — date TBD
 

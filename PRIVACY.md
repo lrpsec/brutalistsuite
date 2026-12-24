@@ -1,6 +1,6 @@
 # Privacy
 
-BRUTALIST SUITE apps by lrpsec are free apps with **no ads, no tracking and no network use**. They are meant to run offline.
+Brutalist Suite apps by lrpsec are free apps with **no ads, no tracking and no network use**. They are meant to run offline.
 
 This page is a short summary for this repository. The official privacy policy is on the website:
 

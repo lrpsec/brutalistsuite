@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/banner-1280x640-light.png#gh-light-mode-only" width="100%" alt="BRUTALIST SUITE — a suite of minimal apps for desktop and mobile">
-  <img src="assets/banner-1280x640-dark.png#gh-dark-mode-only" width="100%" alt="BRUTALIST SUITE — a suite of minimal apps for desktop and mobile">
+  <img src="assets/banner-1280x640-light.png#gh-light-mode-only" width="100%" alt="Brutalist Suite — a suite of minimal apps for desktop and mobile">
+  <img src="assets/banner-1280x640-dark.png#gh-dark-mode-only" width="100%" alt="Brutalist Suite — a suite of minimal apps for desktop and mobile">
 </p>
 
-<h1 align="center">BRUTALIST SUITE</h1>
+<h1 align="center">Brutalist Suite</h1>
 
 <p align="center"><strong>A suite of minimal apps for desktop and mobile.</strong></p>
 
@@ -24,7 +24,7 @@
 - **Zero ads, trackers or telemetry.** Nothing is collected and nothing is sent anywhere.
 - **Local-first and offline.** Your files stay on your device, and the apps work without an internet connection.
 - **Windows and Android.** Windows 10/11 and Android 8.0 or newer.
-- **7 languages.** English, Spanish, Portuguese (Brazil), Portuguese (Portugal), French, German and Italian on the [BRUTALIST SUITE website](https://brutalistsuite.lrpsec.com/).
+- **7 languages.** English, Spanish, Portuguese (Brazil), Portuguese (Portugal), French, German and Italian on the [Brutalist Suite website](https://brutalistsuite.lrpsec.com/).
 - **One look.** Chakra Petch type, thick square borders, and a light or dark theme.
 
 ---
@@ -33,237 +33,237 @@
 
 | # | App | Platforms |
 | --- | --- | --- |
-| 01 | [BRUTALIST SUITE Books](#brutalist-suite-books) | Windows · Android |
-| 02 | [BRUTALIST SUITE Calculator](#brutalist-suite-calculator) | Windows · Android |
-| 03 | [BRUTALIST SUITE Calendar](#brutalist-suite-calendar) | Windows · Android |
-| 04 | [BRUTALIST SUITE Camera](#brutalist-suite-camera) | Windows · Android |
-| 05 | [BRUTALIST SUITE Clock](#brutalist-suite-clock) | Windows · Android |
-| 06 | [BRUTALIST SUITE Files](#brutalist-suite-files) | Windows · Android |
-| 07 | [BRUTALIST SUITE Gallery](#brutalist-suite-gallery) | Windows · Android |
-| 08 | [BRUTALIST SUITE Music](#brutalist-suite-music) | Windows · Android |
-| 09 | [BRUTALIST SUITE Notes](#brutalist-suite-notes) | Windows · Android |
-| 10 | [BRUTALIST SUITE Paint](#brutalist-suite-paint) | Windows · Android |
-| 11 | [BRUTALIST SUITE Recorder](#brutalist-suite-recorder) | Windows · Android |
+| 01 | [Brutalist Suite Books](#brutalist-suite-books) | Windows · Android |
+| 02 | [Brutalist Suite Calculator](#brutalist-suite-calculator) | Windows · Android |
+| 03 | [Brutalist Suite Calendar](#brutalist-suite-calendar) | Windows · Android |
+| 04 | [Brutalist Suite Camera](#brutalist-suite-camera) | Windows · Android |
+| 05 | [Brutalist Suite Clock](#brutalist-suite-clock) | Windows · Android |
+| 06 | [Brutalist Suite Files](#brutalist-suite-files) | Windows · Android |
+| 07 | [Brutalist Suite Gallery](#brutalist-suite-gallery) | Windows · Android |
+| 08 | [Brutalist Suite Music](#brutalist-suite-music) | Windows · Android |
+| 09 | [Brutalist Suite Notes](#brutalist-suite-notes) | Windows · Android |
+| 10 | [Brutalist Suite Paint](#brutalist-suite-paint) | Windows · Android |
+| 11 | [Brutalist Suite Recorder](#brutalist-suite-recorder) | Windows · Android |
 
-<sub>BRUTALIST SUITE Cinema and BRUTALIST SUITE Maps are coming soon.</sub>
+<sub>Brutalist Suite Cinema and Brutalist Suite Maps are coming soon.</sub>
 
 ---
 
-### BRUTALIST SUITE Books
+### Brutalist Suite Books
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BRUTALIST SUITE Books. -->
+<!-- Add a short description of Brutalist Suite Books. -->
 
 **Features**
 
-<!-- List the key features of BRUTALIST SUITE Books. -->
+<!-- List the key features of Brutalist Suite Books. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BRUTALIST SUITE Books. -->
+<!-- Add screenshots of Brutalist Suite Books. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BRUTALIST SUITE Calculator
+### Brutalist Suite Calculator
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BRUTALIST SUITE Calculator. -->
+<!-- Add a short description of Brutalist Suite Calculator. -->
 
 **Features**
 
-<!-- List the key features of BRUTALIST SUITE Calculator. -->
+<!-- List the key features of Brutalist Suite Calculator. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BRUTALIST SUITE Calculator. -->
+<!-- Add screenshots of Brutalist Suite Calculator. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BRUTALIST SUITE Calendar
+### Brutalist Suite Calendar
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BRUTALIST SUITE Calendar. -->
+<!-- Add a short description of Brutalist Suite Calendar. -->
 
 **Features**
 
-<!-- List the key features of BRUTALIST SUITE Calendar. -->
+<!-- List the key features of Brutalist Suite Calendar. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BRUTALIST SUITE Calendar. -->
+<!-- Add screenshots of Brutalist Suite Calendar. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BRUTALIST SUITE Camera
+### Brutalist Suite Camera
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BRUTALIST SUITE Camera. -->
+<!-- Add a short description of Brutalist Suite Camera. -->
 
 **Features**
 
-<!-- List the key features of BRUTALIST SUITE Camera. -->
+<!-- List the key features of Brutalist Suite Camera. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BRUTALIST SUITE Camera. -->
+<!-- Add screenshots of Brutalist Suite Camera. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BRUTALIST SUITE Clock
+### Brutalist Suite Clock
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BRUTALIST SUITE Clock. -->
+<!-- Add a short description of Brutalist Suite Clock. -->
 
 **Features**
 
-<!-- List the key features of BRUTALIST SUITE Clock. -->
+<!-- List the key features of Brutalist Suite Clock. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BRUTALIST SUITE Clock. -->
+<!-- Add screenshots of Brutalist Suite Clock. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BRUTALIST SUITE Files
+### Brutalist Suite Files
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BRUTALIST SUITE Files. -->
+<!-- Add a short description of Brutalist Suite Files. -->
 
 **Features**
 
-<!-- List the key features of BRUTALIST SUITE Files. -->
+<!-- List the key features of Brutalist Suite Files. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BRUTALIST SUITE Files. -->
+<!-- Add screenshots of Brutalist Suite Files. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BRUTALIST SUITE Gallery
+### Brutalist Suite Gallery
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BRUTALIST SUITE Gallery. -->
+<!-- Add a short description of Brutalist Suite Gallery. -->
 
 **Features**
 
-<!-- List the key features of BRUTALIST SUITE Gallery. -->
+<!-- List the key features of Brutalist Suite Gallery. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BRUTALIST SUITE Gallery. -->
+<!-- Add screenshots of Brutalist Suite Gallery. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BRUTALIST SUITE Music
+### Brutalist Suite Music
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BRUTALIST SUITE Music. -->
+<!-- Add a short description of Brutalist Suite Music. -->
 
 **Features**
 
-<!-- List the key features of BRUTALIST SUITE Music. -->
+<!-- List the key features of Brutalist Suite Music. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BRUTALIST SUITE Music. -->
+<!-- Add screenshots of Brutalist Suite Music. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BRUTALIST SUITE Notes
+### Brutalist Suite Notes
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BRUTALIST SUITE Notes. -->
+<!-- Add a short description of Brutalist Suite Notes. -->
 
 **Features**
 
-<!-- List the key features of BRUTALIST SUITE Notes. -->
+<!-- List the key features of Brutalist Suite Notes. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BRUTALIST SUITE Notes. -->
+<!-- Add screenshots of Brutalist Suite Notes. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BRUTALIST SUITE Paint
+### Brutalist Suite Paint
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BRUTALIST SUITE Paint. -->
+<!-- Add a short description of Brutalist Suite Paint. -->
 
 **Features**
 
-<!-- List the key features of BRUTALIST SUITE Paint. -->
+<!-- List the key features of Brutalist Suite Paint. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BRUTALIST SUITE Paint. -->
+<!-- Add screenshots of Brutalist Suite Paint. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
 ---
 
-### BRUTALIST SUITE Recorder
+### Brutalist Suite Recorder
 
 <sub>Windows · Android</sub>
 
 **Description**
 
-<!-- Add a short description of BRUTALIST SUITE Recorder. -->
+<!-- Add a short description of Brutalist Suite Recorder. -->
 
 **Features**
 
-<!-- List the key features of BRUTALIST SUITE Recorder. -->
+<!-- List the key features of Brutalist Suite Recorder. -->
 
 **Screenshots**
 
-<!-- Add screenshots of BRUTALIST SUITE Recorder. -->
+<!-- Add screenshots of Brutalist Suite Recorder. -->
 
 <p align="right"><a href="#apps">Back to apps ↑</a></p>
 
@@ -275,17 +275,17 @@ Downloads for Windows (`.exe`) and Android (`.apk`) are published on the [Releas
 
 | App | Windows | Android |
 | --- | --- | --- |
-| BRUTALIST SUITE Books | `.exe` | `.apk` |
-| BRUTALIST SUITE Calculator | `.exe` | `.apk` |
-| BRUTALIST SUITE Calendar | `.exe` | `.apk` |
-| BRUTALIST SUITE Camera | `.exe` | `.apk` |
-| BRUTALIST SUITE Clock | `.exe` | `.apk` |
-| BRUTALIST SUITE Files | `.exe` | `.apk` |
-| BRUTALIST SUITE Gallery | `.exe` | `.apk` |
-| BRUTALIST SUITE Music | `.exe` | `.apk` |
-| BRUTALIST SUITE Notes | `.exe` | `.apk` |
-| BRUTALIST SUITE Paint | `.exe` | `.apk` |
-| BRUTALIST SUITE Recorder | `.exe` | `.apk` |
+| Brutalist Suite Books | `.exe` | `.apk` |
+| Brutalist Suite Calculator | `.exe` | `.apk` |
+| Brutalist Suite Calendar | `.exe` | `.apk` |
+| Brutalist Suite Camera | `.exe` | `.apk` |
+| Brutalist Suite Clock | `.exe` | `.apk` |
+| Brutalist Suite Files | `.exe` | `.apk` |
+| Brutalist Suite Gallery | `.exe` | `.apk` |
+| Brutalist Suite Music | `.exe` | `.apk` |
+| Brutalist Suite Notes | `.exe` | `.apk` |
+| Brutalist Suite Paint | `.exe` | `.apk` |
+| Brutalist Suite Recorder | `.exe` | `.apk` |
 
 ---
 
@@ -309,7 +309,7 @@ The hash should match the one listed in `SHA256SUMS`. You can also scan a file o
 
 ## Privacy and security
 
-BRUTALIST SUITE apps have no ads, no tracking and no network use. Read the summary in [PRIVACY.md](PRIVACY.md) and the full [Privacy Policy](https://brutalistsuite.lrpsec.com/privacy-policy/).
+Brutalist Suite apps have no ads, no tracking and no network use. Read the summary in [PRIVACY.md](PRIVACY.md) and the full [Privacy Policy](https://brutalistsuite.lrpsec.com/privacy-policy/).
 
 To report a security issue privately, follow [SECURITY.md](SECURITY.md).
 
