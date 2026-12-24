@@ -1,11 +1,11 @@
 blank_issues_enabled: false
 contact_links:
   - name: Website
-    url: https://baresuite.lrpsec.com/
-    about: The BARESUITE website, including the FAQ.
+    url: https://brutalistsuite.lrpsec.com/
+    about: The BRUTALIST SUITE website, including the FAQ.
   - name: Email support
-    url: mailto:baresuite@lrpsec.com
+    url: mailto:brutalistsuite@lrpsec.com
     about: Questions, support, and anything that should not go in a public issue.
   - name: Report a vulnerability
-    url: https://github.com/lrpsec/baresuite/blob/main/SECURITY.md
-    about: Please email baresuite@lrpsec.com instead of opening a public issue.
+    url: https://github.com/lrpsec/brutalistsuite/blob/main/SECURITY.md
+    about: Please email brutalistsuite@lrpsec.com instead of opening a public issue.

@@ -6,7 +6,7 @@ labels: bug
 ---
 
 **App**
-<!-- Books, Calculator, Calendar, Camera, Clock, Files, Gallery, Games, Home, Keyboard, Music, Notes, Paint, Recorder, Cinema (coming soon), Maps (coming soon), or suite / installer / website / repository -->
+<!-- Books, Calculator, Calendar, Camera, Clock, Files, Gallery, Music, Notes, Paint, Recorder, Cinema (coming soon), Maps (coming soon), or suite / installer / website / repository -->
 
 
 **Platform**
