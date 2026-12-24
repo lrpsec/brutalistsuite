@@ -1,6 +1,6 @@
 # Changelog
 
-All notable releases of Brutalist Apps by lrpsec will be listed here.
+All notable releases of BARESUITE by lrpsec will be listed here.
 
 ## 1.0 — date TBD
 

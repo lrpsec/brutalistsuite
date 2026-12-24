@@ -1,162 +1,390 @@
-# Brutalist Apps
+<p align="center">
+  <img src="assets/banner-1280x640-light.png#gh-light-mode-only" width="100%" alt="BARESUITE — a suite of minimal apps for desktop and mobile">
+  <img src="assets/banner-1280x640-dark.png#gh-dark-mode-only" width="100%" alt="BARESUITE — a suite of minimal apps for desktop and mobile">
+</p>
+
+<h1 align="center">BARESUITE</h1>
+
+<p align="center"><strong>A suite of minimal apps for desktop and mobile.</strong></p>
 
 <p align="center">
-  <img src="assets/banner-1280x640-light.png#gh-light-mode-only" alt="Brutalist Apps — a suite of minimal apps for desktop and mobile">
-  <img src="assets/banner-1280x640-dark.png#gh-dark-mode-only" alt="Brutalist Apps — a suite of minimal apps for desktop and mobile">
+  <a href="https://baresuite.lrpsec.com/">Website</a> ·
+  <a href="https://github.com/lrpsec/brutalist-apps/releases">Releases</a> ·
+  <a href="#apps">Apps</a> ·
+  <a href="https://baresuite.lrpsec.com/privacy-policy/">Privacy Policy</a> ·
+  <a href="SECURITY.md">Security</a> ·
+  <a href="LICENSE">License</a>
 </p>
+
+---
+
+## Principles
+
+- **Free and open source.** Every app is free, under the [MIT license](LICENSE).
+- **Zero ads, trackers or telemetry.** Nothing is collected and nothing is sent anywhere.
+- **Local-first and offline.** Your files stay on your device, and the apps work without an internet connection.
+- **Windows and Android.** Windows 10/11 and Android 8.0 or newer.
+- **7 languages.** English, Spanish, Portuguese (Brazil), Portuguese (Portugal), French, German and Italian on the [BARESUITE website](https://baresuite.lrpsec.com/).
+- **One look.** Chakra Petch type, thick square borders, and a light or dark theme.
+
+---
 
 ## Apps
 
-<table>
-  <tr>
-    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/books.svg#gh-light-mode-only" width="48" height="48" alt="Books"><img src="assets/icons/white/books.svg#gh-dark-mode-only" width="48" height="48" alt="Books"><br>Books</td>
-    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/calculator.svg#gh-light-mode-only" width="48" height="48" alt="Calculator"><img src="assets/icons/white/calculator.svg#gh-dark-mode-only" width="48" height="48" alt="Calculator"><br>Calculator</td>
-    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/calendar.svg#gh-light-mode-only" width="48" height="48" alt="Calendar"><img src="assets/icons/white/calendar.svg#gh-dark-mode-only" width="48" height="48" alt="Calendar"><br>Calendar</td>
-    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/camera.svg#gh-light-mode-only" width="48" height="48" alt="Camera"><img src="assets/icons/white/camera.svg#gh-dark-mode-only" width="48" height="48" alt="Camera"><br>Camera</td>
-    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/clock.svg#gh-light-mode-only" width="48" height="48" alt="Clock"><img src="assets/icons/white/clock.svg#gh-dark-mode-only" width="48" height="48" alt="Clock"><br>Clock</td>
-    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/files.svg#gh-light-mode-only" width="48" height="48" alt="Files"><img src="assets/icons/white/files.svg#gh-dark-mode-only" width="48" height="48" alt="Files"><br>Files</td>
-    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/gallery.svg#gh-light-mode-only" width="48" height="48" alt="Gallery"><img src="assets/icons/white/gallery.svg#gh-dark-mode-only" width="48" height="48" alt="Gallery"><br>Gallery</td>
-    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/games.svg#gh-light-mode-only" width="48" height="48" alt="Games"><img src="assets/icons/white/games.svg#gh-dark-mode-only" width="48" height="48" alt="Games"><br>Games</td>
-  </tr>
-  <tr>
-    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/home.svg#gh-light-mode-only" width="48" height="48" alt="Home"><img src="assets/icons/white/home.svg#gh-dark-mode-only" width="48" height="48" alt="Home"><br>Home</td>
-    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/keyboard.svg#gh-light-mode-only" width="48" height="48" alt="Keyboard"><img src="assets/icons/white/keyboard.svg#gh-dark-mode-only" width="48" height="48" alt="Keyboard"><br>Keyboard</td>
-    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/music.svg#gh-light-mode-only" width="48" height="48" alt="Music"><img src="assets/icons/white/music.svg#gh-dark-mode-only" width="48" height="48" alt="Music"><br>Music</td>
-    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/notes.svg#gh-light-mode-only" width="48" height="48" alt="Notes"><img src="assets/icons/white/notes.svg#gh-dark-mode-only" width="48" height="48" alt="Notes"><br>Notes</td>
-    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/paint.svg#gh-light-mode-only" width="48" height="48" alt="Paint"><img src="assets/icons/white/paint.svg#gh-dark-mode-only" width="48" height="48" alt="Paint"><br>Paint</td>
-    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/recorder.svg#gh-light-mode-only" width="48" height="48" alt="Recorder"><img src="assets/icons/white/recorder.svg#gh-dark-mode-only" width="48" height="48" alt="Recorder"><br>Recorder</td>
-    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/cinema.svg#gh-light-mode-only" width="48" height="48" alt="Cinema"><img src="assets/icons/white/cinema.svg#gh-dark-mode-only" width="48" height="48" alt="Cinema"><br>Cinema</td>
-    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/maps.svg#gh-light-mode-only" width="48" height="48" alt="Maps"><img src="assets/icons/white/maps.svg#gh-dark-mode-only" width="48" height="48" alt="Maps"><br>Maps</td>
-  </tr>
-</table>
-
-## Platforms
-
-| App | Windows | Android |
+| # | App | Platforms |
 | --- | --- | --- |
-| Books | Yes | Yes |
-| Calculator | Yes | Yes |
-| Calendar | Yes | Yes |
-| Camera | Yes | Yes |
-| Clock | Yes | Yes |
-| Files | Yes | Yes |
-| Gallery | Yes | Yes |
-| Games | Yes | — |
-| Home | — | Yes |
-| Keyboard | — | Yes |
-| Music | Yes | Yes |
-| Notes | Yes | Yes |
-| Paint | Yes | Yes |
-| Recorder | Yes | Yes |
-| Cinema | Coming soon | Coming soon |
-| Maps | Coming soon | Coming soon |
+| 01 | [BARESUITE Books](#baresuite-books) | Windows · Android |
+| 02 | [BARESUITE Calculator](#baresuite-calculator) | Windows · Android |
+| 03 | [BARESUITE Calendar](#baresuite-calendar) | Windows · Android |
+| 04 | [BARESUITE Camera](#baresuite-camera) | Windows · Android |
+| 05 | [BARESUITE Clock](#baresuite-clock) | Windows · Android |
+| 06 | [BARESUITE Files](#baresuite-files) | Windows · Android |
+| 07 | [BARESUITE Gallery](#baresuite-gallery) | Windows · Android |
+| 08 | [BARESUITE Games](#baresuite-games) | Windows |
+| 09 | [BARESUITE Home](#baresuite-home) | Android |
+| 10 | [BARESUITE Keyboard](#baresuite-keyboard) | Android |
+| 11 | [BARESUITE Music](#baresuite-music) | Windows · Android |
+| 12 | [BARESUITE Notes](#baresuite-notes) | Windows · Android |
+| 13 | [BARESUITE Paint](#baresuite-paint) | Windows · Android |
+| 14 | [BARESUITE Recorder](#baresuite-recorder) | Windows · Android |
+
+<sub>BARESUITE Cinema and BARESUITE Maps are coming soon.</sub>
+
+---
+
+### BARESUITE Books
+
+<sub>Windows · Android</sub>
+
+**Description**
+
+<!-- Add a short description of BARESUITE Books. -->
+
+**Features**
+
+<!-- List the key features of BARESUITE Books. -->
+
+**Screenshots**
+
+<!-- Add screenshots of BARESUITE Books. -->
+
+<p align="right"><a href="#apps">Back to apps ↑</a></p>
+
+---
+
+### BARESUITE Calculator
+
+<sub>Windows · Android</sub>
+
+**Description**
+
+<!-- Add a short description of BARESUITE Calculator. -->
+
+**Features**
+
+<!-- List the key features of BARESUITE Calculator. -->
+
+**Screenshots**
+
+<!-- Add screenshots of BARESUITE Calculator. -->
+
+<p align="right"><a href="#apps">Back to apps ↑</a></p>
+
+---
+
+### BARESUITE Calendar
+
+<sub>Windows · Android</sub>
+
+**Description**
+
+<!-- Add a short description of BARESUITE Calendar. -->
+
+**Features**
+
+<!-- List the key features of BARESUITE Calendar. -->
+
+**Screenshots**
+
+<!-- Add screenshots of BARESUITE Calendar. -->
+
+<p align="right"><a href="#apps">Back to apps ↑</a></p>
+
+---
+
+### BARESUITE Camera
+
+<sub>Windows · Android</sub>
+
+**Description**
+
+<!-- Add a short description of BARESUITE Camera. -->
+
+**Features**
+
+<!-- List the key features of BARESUITE Camera. -->
+
+**Screenshots**
+
+<!-- Add screenshots of BARESUITE Camera. -->
+
+<p align="right"><a href="#apps">Back to apps ↑</a></p>
+
+---
+
+### BARESUITE Clock
+
+<sub>Windows · Android</sub>
+
+**Description**
+
+<!-- Add a short description of BARESUITE Clock. -->
+
+**Features**
+
+<!-- List the key features of BARESUITE Clock. -->
+
+**Screenshots**
+
+<!-- Add screenshots of BARESUITE Clock. -->
+
+<p align="right"><a href="#apps">Back to apps ↑</a></p>
+
+---
+
+### BARESUITE Files
+
+<sub>Windows · Android</sub>
+
+**Description**
+
+<!-- Add a short description of BARESUITE Files. -->
+
+**Features**
+
+<!-- List the key features of BARESUITE Files. -->
+
+**Screenshots**
+
+<!-- Add screenshots of BARESUITE Files. -->
+
+<p align="right"><a href="#apps">Back to apps ↑</a></p>
+
+---
+
+### BARESUITE Gallery
+
+<sub>Windows · Android</sub>
+
+**Description**
+
+<!-- Add a short description of BARESUITE Gallery. -->
+
+**Features**
+
+<!-- List the key features of BARESUITE Gallery. -->
+
+**Screenshots**
+
+<!-- Add screenshots of BARESUITE Gallery. -->
+
+<p align="right"><a href="#apps">Back to apps ↑</a></p>
+
+---
+
+### BARESUITE Games
+
+<sub>Windows</sub>
+
+**Description**
+
+<!-- Add a short description of BARESUITE Games. -->
+
+**Features**
+
+<!-- List the key features of BARESUITE Games. -->
+
+**Screenshots**
+
+<!-- Add screenshots of BARESUITE Games. -->
+
+<p align="right"><a href="#apps">Back to apps ↑</a></p>
+
+---
+
+### BARESUITE Home
+
+<sub>Android</sub>
+
+**Description**
+
+<!-- Add a short description of BARESUITE Home. -->
+
+**Features**
+
+<!-- List the key features of BARESUITE Home. -->
+
+**Screenshots**
+
+<!-- Add screenshots of BARESUITE Home. -->
+
+<p align="right"><a href="#apps">Back to apps ↑</a></p>
+
+---
+
+### BARESUITE Keyboard
+
+<sub>Android</sub>
+
+**Description**
+
+<!-- Add a short description of BARESUITE Keyboard. -->
+
+**Features**
+
+<!-- List the key features of BARESUITE Keyboard. -->
+
+**Screenshots**
+
+<!-- Add screenshots of BARESUITE Keyboard. -->
+
+<p align="right"><a href="#apps">Back to apps ↑</a></p>
+
+---
+
+### BARESUITE Music
+
+<sub>Windows · Android</sub>
+
+**Description**
+
+<!-- Add a short description of BARESUITE Music. -->
+
+**Features**
+
+<!-- List the key features of BARESUITE Music. -->
+
+**Screenshots**
+
+<!-- Add screenshots of BARESUITE Music. -->
+
+<p align="right"><a href="#apps">Back to apps ↑</a></p>
+
+---
+
+### BARESUITE Notes
+
+<sub>Windows · Android</sub>
+
+**Description**
+
+<!-- Add a short description of BARESUITE Notes. -->
+
+**Features**
+
+<!-- List the key features of BARESUITE Notes. -->
+
+**Screenshots**
+
+<!-- Add screenshots of BARESUITE Notes. -->
+
+<p align="right"><a href="#apps">Back to apps ↑</a></p>
+
+---
+
+### BARESUITE Paint
+
+<sub>Windows · Android</sub>
+
+**Description**
+
+<!-- Add a short description of BARESUITE Paint. -->
+
+**Features**
+
+<!-- List the key features of BARESUITE Paint. -->
+
+**Screenshots**
+
+<!-- Add screenshots of BARESUITE Paint. -->
+
+<p align="right"><a href="#apps">Back to apps ↑</a></p>
+
+---
+
+### BARESUITE Recorder
+
+<sub>Windows · Android</sub>
+
+**Description**
+
+<!-- Add a short description of BARESUITE Recorder. -->
+
+**Features**
+
+<!-- List the key features of BARESUITE Recorder. -->
+
+**Screenshots**
+
+<!-- Add screenshots of BARESUITE Recorder. -->
+
+<p align="right"><a href="#apps">Back to apps ↑</a></p>
+
+---
 
 ## Downloads
 
+Downloads for Windows (`.exe`) and Android (`.apk`) are published on the [Releases](https://github.com/lrpsec/brutalist-apps/releases) page. See the [website](https://baresuite.lrpsec.com/) for more.
+
 | App | Windows | Android |
 | --- | --- | --- |
-| Books | `Books-1.0-Setup.exe` (link TBD) | `Books-1.0.apk` (link TBD) |
-| Calculator | `Calculator-1.0-Setup.exe` (link TBD) | `Calculator-1.0.apk` (link TBD) |
-| Calendar | `Calendar-1.0-Setup.exe` (link TBD) | `Calendar-1.0.apk` (link TBD) |
-| Camera | `Camera-1.0-Setup.exe` (link TBD) | `Camera-1.0.apk` (link TBD) |
-| Clock | `Clock-1.0-Setup.exe` (link TBD) | `Clock-1.0.apk` (link TBD) |
-| Files | `Files-1.0-Setup.exe` (link TBD) | `Files-1.0.apk` (link TBD) |
-| Gallery | `Gallery-1.0-Setup.exe` (link TBD) | `Gallery-1.0.apk` (link TBD) |
-| Games | `Games-1.0-Setup.exe` (link TBD) | — |
-| Home | — | `Home-1.0.apk` (link TBD) |
-| Keyboard | — | `Keyboard-1.0.apk` (link TBD) |
-| Music | `Music-1.0-Setup.exe` (link TBD) | `Music-1.0.apk` (link TBD) |
-| Notes | `Notes-1.0-Setup.exe` (link TBD) | `Notes-1.0.apk` (link TBD) |
-| Paint | `Paint-1.0-Setup.exe` (link TBD) | `Paint-1.0.apk` (link TBD) |
-| Recorder | `Recorder-1.0-Setup.exe` (link TBD) | `Recorder-1.0.apk` (link TBD) |
-| Cinema | Coming soon | Coming soon |
-| Maps | Coming soon | Coming soon |
+| BARESUITE Books | `.exe` | `.apk` |
+| BARESUITE Calculator | `.exe` | `.apk` |
+| BARESUITE Calendar | `.exe` | `.apk` |
+| BARESUITE Camera | `.exe` | `.apk` |
+| BARESUITE Clock | `.exe` | `.apk` |
+| BARESUITE Files | `.exe` | `.apk` |
+| BARESUITE Gallery | `.exe` | `.apk` |
+| BARESUITE Games | `.exe` | — |
+| BARESUITE Home | — | `.apk` |
+| BARESUITE Keyboard | — | `.apk` |
+| BARESUITE Music | `.exe` | `.apk` |
+| BARESUITE Notes | `.exe` | `.apk` |
+| BARESUITE Paint | `.exe` | `.apk` |
+| BARESUITE Recorder | `.exe` | `.apk` |
 
-## Checksums and VirusTotal
+---
 
-| App | File | SHA-256 | VirusTotal |
-| --- | --- | --- | --- |
-| Books | `Books-1.0-Setup.exe` | TBD | TBD |
-| Books | `Books-1.0.apk` | TBD | TBD |
-| Calculator | `Calculator-1.0-Setup.exe` | TBD | TBD |
-| Calculator | `Calculator-1.0.apk` | TBD | TBD |
-| Calendar | `Calendar-1.0-Setup.exe` | TBD | TBD |
-| Calendar | `Calendar-1.0.apk` | TBD | TBD |
-| Camera | `Camera-1.0-Setup.exe` | TBD | TBD |
-| Camera | `Camera-1.0.apk` | TBD | TBD |
-| Clock | `Clock-1.0-Setup.exe` | TBD | TBD |
-| Clock | `Clock-1.0.apk` | TBD | TBD |
-| Files | `Files-1.0-Setup.exe` | TBD | TBD |
-| Files | `Files-1.0.apk` | TBD | TBD |
-| Gallery | `Gallery-1.0-Setup.exe` | TBD | TBD |
-| Gallery | `Gallery-1.0.apk` | TBD | TBD |
-| Games | `Games-1.0-Setup.exe` | TBD | TBD |
-| Home | `Home-1.0.apk` | TBD | TBD |
-| Keyboard | `Keyboard-1.0.apk` | TBD | TBD |
-| Music | `Music-1.0-Setup.exe` | TBD | TBD |
-| Music | `Music-1.0.apk` | TBD | TBD |
-| Notes | `Notes-1.0-Setup.exe` | TBD | TBD |
-| Notes | `Notes-1.0.apk` | TBD | TBD |
-| Paint | `Paint-1.0-Setup.exe` | TBD | TBD |
-| Paint | `Paint-1.0.apk` | TBD | TBD |
-| Recorder | `Recorder-1.0-Setup.exe` | TBD | TBD |
-| Recorder | `Recorder-1.0.apk` | TBD | TBD |
+## Verification
 
-## Install
+Every release includes a [SHA256SUMS](SHA256SUMS) file with the SHA-256 checksum of each download. Check a file before you install it:
 
-### Windows
+```powershell
+# Windows (PowerShell)
+Get-FileHash -Algorithm SHA256 .\<file>
+```
 
-### Android
+```bash
+# Linux or macOS
+sha256sum <file>
+```
 
-## System requirements
+The hash should match the one listed in `SHA256SUMS`. You can also scan a file on [VirusTotal](https://www.virustotal.com/).
 
-## Android permissions
+---
 
-## Privacy
+## Privacy and security
 
-## Screenshots
+BARESUITE apps have no ads, no tracking and no network use. Read the summary in [PRIVACY.md](PRIVACY.md) and the full [Privacy Policy](https://baresuite.lrpsec.com/privacy-policy/).
 
-<p align="center">
-  <img src="assets/screenshots/books-desktop-16x9.png" width="30%" alt="Books — screenshot coming soon">
-  &nbsp;
-  <img src="assets/screenshots/music-desktop-16x9.png" width="30%" alt="Music — screenshot coming soon">
-  &nbsp;
-  <img src="assets/screenshots/files-desktop-16x9.png" width="30%" alt="Files — screenshot coming soon">
-</p>
+To report a security issue privately, follow [SECURITY.md](SECURITY.md).
 
-<p align="center">
-  <img src="assets/screenshots/home-phone-9x16.png" width="18%" alt="Home — screenshot coming soon">
-  &nbsp;
-  <img src="assets/screenshots/notes-phone-9x16.png" width="18%" alt="Notes — screenshot coming soon">
-</p>
-
-## FAQ
-
-**Question 1 (to be filled)**  
-Answer (to be filled)
-
-**Question 2 (to be filled)**  
-Answer (to be filled)
-
-**Question 3 (to be filled)**  
-Answer (to be filled)
-
-**Question 4 (to be filled)**  
-Answer (to be filled)
-
-**Question 5 (to be filled)**  
-Answer (to be filled)
-
-## Changelog
-
-## Roadmap
-
-## Source
+---
 
 ## License
 
 [MIT](LICENSE) © lrpsec
 
-## Security
-
-## Support and contact
+<p align="center">
+  <sub><a href="https://baresuite.lrpsec.com/">baresuite.lrpsec.com</a> · <a href="mailto:baresuite@lrpsec.com">baresuite@lrpsec.com</a> · <a href="https://lrpsec.com/">lrpsec.com</a></sub>
+</p>

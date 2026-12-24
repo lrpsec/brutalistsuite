@@ -1,6 +1,6 @@
 # Release checklist
 
-Use this list when cutting a public version (starting with 1.0). Do not commit installers, APKs or other binaries into git. Attach them to the GitHub Release and upload them to itch.io instead.
+Use this list when cutting a public version (starting with 1.0). Do not commit installers, APKs or other binaries into git. Attach them to the GitHub Release instead.
 
 Date / version: _______________
 
@@ -59,18 +59,9 @@ A file page on VirusTotal has the form:
 - [ ] All installers, APKs and `SHA256SUMS` uploaded as release assets
 - [ ] Release is published (or saved as a draft first, then published)
 
-## itch.io
-
-- [ ] Project still a **Downloadable** **Tools** page for the whole suite (unless that decision changed)
-- [ ] Cover, page banner and theme already set
-- [ ] Real screenshots uploaded, replacing the placeholders, if they are ready; otherwise leave the labeled placeholders
-- [ ] Each file uploaded and tagged **Windows** or **Android**
-- [ ] Visibility set from draft to public only when the files and description are ready
-- [ ] itch.io URL added to the README (replace “URL TBD”)
-
 ## Website
 
-- [ ] Download buttons on [lrpsec.com/brutalist-apps](https://lrpsec.com/brutalist-apps/) pointed at the GitHub Release and/or itch.io
+- [ ] Download buttons on [baresuite.lrpsec.com](https://baresuite.lrpsec.com/) pointed at the GitHub Release
 - [ ] Site descriptions, FAQ and screenshots updated if that copy is ready
 - [ ] Privacy policy still matches how the released apps actually behave
 
@@ -78,4 +69,4 @@ A file page on VirusTotal has the form:
 
 - [ ] A clean machine (or a VM) can install a Windows app and an Android APK from the public links
 - [ ] SHA-256 of the downloaded files still matches `SHA256SUMS`
-- [ ] Support email [business@lrpsec.com](mailto:business@lrpsec.com) is monitored
+- [ ] Support email [baresuite@lrpsec.com](mailto:baresuite@lrpsec.com) is monitored

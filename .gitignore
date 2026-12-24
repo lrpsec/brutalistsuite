@@ -1,5 +1,5 @@
 # Build artifacts and secrets do not belong in this repository.
-# Publish installers and APKs on the GitHub Release and on itch.io instead.
+# Publish installers and APKs on the GitHub Release instead.
 # See RELEASE-CHECKLIST.md.
 
 *.exe
