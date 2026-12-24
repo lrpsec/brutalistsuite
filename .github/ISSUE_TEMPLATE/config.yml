@@ -7,5 +7,5 @@ contact_links:
     url: mailto:baresuite@lrpsec.com
     about: Questions, support, and anything that should not go in a public issue.
   - name: Report a vulnerability
-    url: https://github.com/lrpsec/brutalist-apps/blob/main/SECURITY.md
+    url: https://github.com/lrpsec/baresuite/blob/main/SECURITY.md
     about: Please email baresuite@lrpsec.com instead of opening a public issue.
