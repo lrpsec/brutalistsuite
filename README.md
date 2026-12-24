@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://baresuite.lrpsec.com/">Website</a> ·
-  <a href="https://github.com/lrpsec/brutalist-apps/releases">Releases</a> ·
+  <a href="https://github.com/lrpsec/baresuite/releases">Releases</a> ·
   <a href="#apps">Apps</a> ·
   <a href="https://baresuite.lrpsec.com/privacy-policy/">Privacy Policy</a> ·
   <a href="SECURITY.md">Security</a> ·
@@ -334,7 +334,7 @@
 
 ## Downloads
 
-Downloads for Windows (`.exe`) and Android (`.apk`) are published on the [Releases](https://github.com/lrpsec/brutalist-apps/releases) page. See the [website](https://baresuite.lrpsec.com/) for more.
+Downloads for Windows (`.exe`) and Android (`.apk`) are published on the [Releases](https://github.com/lrpsec/baresuite/releases) page. See the [website](https://baresuite.lrpsec.com/) for more.
 
 | App | Windows | Android |
 | --- | --- | --- |
