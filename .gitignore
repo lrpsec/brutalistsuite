@@ -1,12 +1,21 @@
-# Build artifacts and secrets do not belong in this repository.
-# Publish installers and APKs on the GitHub Release instead.
-# See RELEASE-CHECKLIST.md.
+# This repository contains documentation only.
+# Publish app downloads on GitHub Releases instead.
 
+# App downloads, bundles and libraries
 *.exe
 *.msi
 *.apk
 *.aab
 *.ipa
+*.idsig
+*.zip
+*.7z
+*.tar.gz
+*.appimage
+*.AppImage
+*.dll
+
+# Signing keys and secrets
 *.keystore
 *.jks
 *.pfx
@@ -15,3 +24,22 @@
 *.pem
 *.key
 *.p8
+signing.properties
+keystore.properties
+local.properties
+.env
+.env.*
+release-keys/
+
+# Application source
+/Android/
+/Windows/
+
+# System and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+.vs/
+*.log

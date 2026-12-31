@@ -1,30 +1,26 @@
 # Changelog
 
-All notable releases of Brutalist Suite by lrpsec will be listed here.
+All notable releases of Brutalist Suite by [LRPSEC](https://lrpsec.com/) are listed here.
 
-## 1.0 — date TBD
+## 1.0 (upcoming)
 
-First public release of the suite. Every app below is a new 1.0.
+First public release of Brutalist Suite.
 
 ### Included
 
-- Books, Calculator, Calendar, Camera, Clock, Files, Gallery, Music, Notes, Paint, Recorder
-- Windows 10/11 (.NET WPF, .NET Framework 4.8) and Android (minimum version TBD)
-- English and Spanish
-- Light and dark themes
-- MIT license, no ads, no tracking, offline use
+- 12 apps for Windows: Books, Calculator, Calendar, Camera, Clock, Files, Gallery, Games, Music, Notes, Paint and Recorder.
+- 13 apps for Android: Books, Calculator, Calendar, Camera, Clock, Files, Gallery, Home, Keyboard, Music, Notes, Paint and Recorder.
+- Support for Windows 10 and 11 (64-bit, .NET Framework 4.8 or newer) and Android 8.0 (API 26) or newer, plus a Linux bundle.
+- Seven languages: Deutsch, English, Español, Français, Italiano, Português (Brasil) and Português (Portugal).
+- Light and dark themes. Camera uses the light theme.
+- Free and open source under the [MIT license](LICENSE), with no ads, no tracking and offline use.
 
 ### Not in this release
 
-- Games, Home and Keyboard (paused)
-
-- Cinema (coming soon)
-- Maps (coming soon; features not decided yet)
-- Additional languages beyond English and Spanish
-- Google Play listing (planned later)
-- Real app screenshots (placeholders are used until the apps are finished)
+- Cinema and Maps (coming soon).
+- Linux AppImages (planned after 1.0).
 
 ### Notes
 
-- Download links, SHA-256 checksums and VirusTotal scans will be added to the README and to [SHA256SUMS](SHA256SUMS) when the files are published.
-- Some Android permissions and the Android minimum version still need to be confirmed before this release is cut. See the README.
+- Downloads and their checksums, `SHA256SUMS.txt`, will be available with 1.0 on [GitHub Releases](https://github.com/lrpsec/brutalistsuite/releases).
+- See [README.md](README.md) for supported file types and [PRIVACY.md](PRIVACY.md) for device permissions.
