@@ -6,12 +6,10 @@ labels: enhancement
 ---
 
 **App**
-<!-- Books, Calculator, Calendar, Camera, Clock, Files, Gallery, Music, Notes, Paint, Recorder, Cinema (coming soon), Maps (coming soon), or suite / website / repository -->
-
+<!-- Books, Calculator, Calendar, Camera, Clock, Files, Gallery, Games (Windows), Home (Android), Keyboard (Android), Music, Notes, Paint, Recorder, Cinema (coming soon), Maps (coming soon), or suite / installer / website / repository -->
 
 **Platform**
-<!-- Windows, Android, both, or not applicable -->
-
+<!-- Windows, Linux, Android, several, or not applicable -->
 
 **The request**
 What you would like to be able to do, and why it would help.
